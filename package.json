@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "eleventy",
-    "dev": "eleventy --serve"
+    "dev": "eleventy --serve --port=8080"
   },
   "description": "A faithful Eleventy conversion of the Start Bootstrap Creative theme.",
   "dependencies": {
